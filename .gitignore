@@ -1,0 +1,20 @@
+cmake-build-*/
+build/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+
+.idea/
+.cproject
+.project
+.vscode/
+
+# CubeMX 手工改前的备份
+Backup/
+
+Thumbs.db
+.DS_Store
+desktop.ini
